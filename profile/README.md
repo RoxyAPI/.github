@@ -225,7 +225,6 @@ Newer than the incumbents, and further along than that usually implies.
 | March 2025 | Cumulative production traffic crosses 1 million API requests |
 | March 2026 | Production traffic reaches a run rate of 10 million requests per quarter |
 | May 2026 | About 200,000 calls per month arrive from AI agents over Remote MCP |
-| September 2026 | Roxy Ephemeris reads the NASA JPL DE440 ephemeris directly; the [open benchmark](https://roxyapi.github.io/astrology-api-benchmark/) median is 0.05 arcseconds (0.00001 degrees), maximum 0.32 arcseconds (0.00009 degrees) |
 | September 2026 | 4.5 million+ API requests per month, 1.5 million+ of them from AI agents |
 
 RoxyAPI is independently operated, and every number on this page is one you can check.
