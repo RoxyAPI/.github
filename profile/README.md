@@ -6,6 +6,8 @@
 
 **RoxyAPI is the data layer for insight, belief and prediction apps: one Astrology API key for all 18+ insight domains, with a hosted astrology MCP server for every domain.** Western and Vedic astrology, forecast, Human Design, Chinese astrology, feng shui, Mesoamerican astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dreams, angel numbers and location, through one REST API, typed SDKs, and Remote MCP. Calculations read the NASA JPL DE440 ephemeris directly and are verified against NASA JPL Horizons. One request is one unit on every endpoint, nothing AGPL sits anywhere in the stack, and every plan includes every domain.
 
+**231 of 231 planet positions verified against NASA JPL Horizons** in an [open MIT benchmark](https://roxyapi.github.io/astrology-api-benchmark/ "RoxyAPI astrology API benchmark report: every position, its deviation from NASA JPL Horizons, and the worst case named"). A free daily allowance, no account needed; plans from $39 a month for every domain.
+
 The Spiritual OS layer for agentic AI. Your app and your agents plug in; your model, your prompt and your users stay yours.
 
 [![Live API](https://img.shields.io/badge/API-Live_playground-1f6feb?style=flat-square&logo=swagger&logoColor=white)](https://roxyapi.com/api-reference)
@@ -25,13 +27,12 @@ The Spiritual OS layer for agentic AI. Your app and your agents plug in; your mo
 | Domains under one key | 18+, each a genuinely distinct system |
 | Production endpoints | 261+, one call returns a complete result |
 | Agent tools over Remote MCP | 258+, one tool per calculation endpoint, one hosted server per domain |
-| Automated tests per deploy | 13,000+, including 3,000+ gold-standard tests pinned to named external references |
-| Median deviation from NASA JPL Horizons DE441 | 0.05 arcseconds (0.00001 degrees), in an open MIT benchmark you can re-run |
+| Automated tests per deploy | 16,800+, including 3,600+ gold-standard tests pinned to named external references |
+| Deviation from NASA JPL Horizons DE441 | 231 of 231 planet positions within 0.32 arcseconds (0.00009 degrees), median 0.05 arcseconds (0.00001 degrees), in an [open MIT benchmark](https://roxyapi.github.io/astrology-api-benchmark/) you can re-run |
 | Interpretation languages | 10+ via one query parameter, included in every plan |
 | Typed SDKs | TypeScript, Python, PHP, C#, Go, Rust and Dart, plus a WordPress plugin and an n8n node |
 | Pricing | 1 request = 1 unit on every data endpoint, REST and MCP alike, no credit weighting. From 39 USD per month for every domain, as low as 1.80 USD per domain on annual billing |
-| Median response time | Under 50 ms |
-| Uptime | Reported on an [independent status page](https://stats.uptimerobot.com/T0kPZKlAjf "Live RoxyAPI uptime on UptimeRobot, an independently hosted third party status page") we cannot edit, against a 99.95 percent SLA |
+| Uptime | Reported on an [independent status page](https://stats.uptimerobot.com/T0kPZKlAjf "Live RoxyAPI uptime on UptimeRobot, an independently hosted third party status page") we cannot edit, against a 99.95 percent uptime target on every plan, carried as an SLA on Enterprise |
 | Data at rest | Germany, inside the EU, on every plan |
 | Licensing | Commercial on every plan. No AGPL, no copyleft, no royalties |
 
@@ -114,10 +115,10 @@ Breadth usually costs depth. Here it does not, and the proof is named endpoints 
 Astronomy is the one place AI confidently invents answers. RoxyAPI publishes the evidence instead of asking to be trusted.
 
 - **Roxy Ephemeris**, built in house, reads the **NASA JPL DE440** ephemeris directly and is verified against **NASA JPL Horizons DE441**.
-- **13,000+ automated tests run on every deploy**, including **3,000+ gold-standard tests** each pinned to a named external reference.
-- **An open, MIT-licensed benchmark** anyone can clone and point at any astrology API: [astrology-api-benchmark](https://github.com/RoxyAPI/astrology-api-benchmark "MIT licensed reproducible astrology API accuracy benchmark verified against NASA JPL Horizons DE441"). Median deviation **0.05 arcseconds (0.00001 degrees)**; its README holds the full results, the worst point named, and the script and dataset to reproduce them.
+- **16,800+ automated tests run on every deploy**, including **3,600+ gold-standard tests** each pinned to a named external reference.
+- **An open, MIT-licensed benchmark** anyone can clone and point at any astrology API: [astrology-api-benchmark](https://github.com/RoxyAPI/astrology-api-benchmark "MIT licensed reproducible astrology API accuracy benchmark verified against NASA JPL Horizons DE441"). **231 of 231 planet positions within 0.32 arcseconds (0.00009 degrees)**, median **0.05 arcseconds (0.00001 degrees)** ([report](https://roxyapi.github.io/astrology-api-benchmark/)); its README holds the full results, the worst point named, and the script and dataset to reproduce them.
 - **Published methodology** with the test corpus, tolerances and reference sources per domain: [roxyapi.com/methodology](https://roxyapi.com/methodology "RoxyAPI methodology: test corpus, tolerances, named reference sources, and verification tables").
-- **Proof before you pay.** The [live playground](https://roxyapi.com/api-reference "RoxyAPI live playground returning real production responses from the typed OpenAPI specification, no signup required") returns real production responses with no signup.
+- **Proof before you pay.** The [live playground](https://roxyapi.com/api-reference "RoxyAPI live playground returning real production responses from the typed OpenAPI specification, no signup required") returns real production responses with no signup. A free daily allowance, no account needed.
 
 ## Licensing, privacy and data residency
 
@@ -139,7 +140,7 @@ Run these checks against any vendor, including us.
 | New domains land inside the existing plan | Yes | No, new invoice | No, new build |
 | Hosted Remote MCP server per domain | Yes, plus a stdio package | Varies, local stdio wrappers | No, build your own |
 | Token-optimized agent responses | Yes, opt-in and lossless | Not offered | Not offered |
-| Automated tests published per deploy | Yes, 13,000+ with 3,000+ gold-standard | Not published | Yours to write |
+| Automated tests published per deploy | Yes, 16,800+ with 3,600+ gold-standard | Not published | Yours to write |
 | Open benchmark anyone can re-run against any provider | Yes, MIT | No public artifact | Run it yourself |
 | Real production responses before you pay | Yes, no signup | Varies, signup or sandbox | Install first |
 | Typed SDKs generated from a live spec | Yes, native packages with AGENTS.md | Varies, hand-kept exports | Read the source |
@@ -224,7 +225,7 @@ Newer than the incumbents, and further along than that usually implies.
 | March 2025 | Cumulative production traffic crosses 1 million API requests |
 | March 2026 | Production traffic reaches a run rate of 10 million requests per quarter |
 | May 2026 | About 200,000 calls per month arrive from AI agents over Remote MCP |
-| September 2026 | Roxy Ephemeris reads the NASA JPL DE440 ephemeris directly; the open benchmark median is 0.05 arcseconds |
+| September 2026 | Roxy Ephemeris reads the NASA JPL DE440 ephemeris directly; the [open benchmark](https://roxyapi.github.io/astrology-api-benchmark/) median is 0.05 arcseconds (0.00001 degrees), maximum 0.32 arcseconds (0.00009 degrees) |
 | September 2026 | 4.5 million+ API requests per month, 1.5 million+ of them from AI agents |
 
 RoxyAPI is independently operated, and every number on this page is one you can check.
@@ -272,7 +273,7 @@ Nothing about your end users is kept: birth data is computed in memory and never
 
 ## Get started
 
-1. Get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing "RoxyAPI plans and quotas: every domain included on every plan, instant activation"). Every plan includes every domain.
+1. Start on a free daily allowance, no account needed, or get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing "RoxyAPI plans and quotas: every domain included on every plan, instant activation"). Every plan includes every domain.
 2. Try the [live playground](https://roxyapi.com/api-reference "RoxyAPI live playground with real production responses and no signup").
 3. Install an SDK, paste a widget, sell a branded report, or point your agent at a Remote MCP server.
 
